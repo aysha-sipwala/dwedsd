@@ -442,6 +442,84 @@
             color: #625b63;
         }
 
+        /* Wedding Location */
+
+        .location {
+            background: var(--snow);
+            padding: 100px 9vw;
+        }
+
+        .location-wrap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .location-info h2 {
+            font-size: clamp(42px, 6vw, 75px);
+            line-height: .95;
+            letter-spacing: -.065em;
+            margin: 18px 0;
+        }
+
+        .location-info h2 em {
+            font: italic 1em 'Playfair Display';
+            color: var(--ruby);
+        }
+
+        .location-info p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--muted);
+            max-width: 430px;
+        }
+
+        .location-card {
+            background: var(--mauve-pale);
+            padding: 35px;
+            border: 1px solid var(--line);
+        }
+
+        .location-card .eyebrow {
+            margin-bottom: 15px;
+        }
+
+        .location-card h3 {
+            font: 500 32px 'Playfair Display', serif;
+            margin: 0 0 12px;
+        }
+
+        .location-card p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: var(--muted);
+        }
+
+        .map-link {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 14px 22px;
+            background: var(--violet);
+            color: var(--snow);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+            transition: .2s;
+        }
+
+        .map-link:hover {
+            background: var(--ruby);
+            transform: translateY(-2px);
+        }
+
+        .location-icon {
+            font: 38px 'Playfair Display';
+            color: var(--ruby);
+            margin-bottom: 15px;
+        }
+
         /* Interactive Wedding Section */
 
         .fun {
@@ -702,6 +780,15 @@
                 display: block;
             }
 
+            .location-wrap {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .location-card {
+                padding: 25px;
+            }
+
             .choices {
                 grid-template-columns: 1fr 1fr;
             }
@@ -753,97 +840,6 @@
             .unit span {
                 font-size: 8px;
             }
-
-            
-            /* Wedding Location */
-            
-            .location {
-                background: var(--snow);
-                padding: 100px 9vw;
-            }
-            
-            .location-wrap {
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 50px;
-                align-items: center;
-            }
-            
-            .location-info h2 {
-                font-size: clamp(42px, 6vw, 75px);
-                line-height: .95;
-                letter-spacing: -.065em;
-                margin: 18px 0;
-            }
-            
-            .location-info h2 em {
-                font: italic 1em 'Playfair Display';
-                color: var(--ruby);
-            }
-            
-            .location-info p {
-                font-size: 15px;
-                line-height: 1.8;
-                color: var(--muted);
-                max-width: 430px;
-            }
-            
-            .location-card {
-                background: var(--mauve-pale);
-                padding: 35px;
-                border: 1px solid var(--line);
-            }
-            
-            .location-card .eyebrow {
-                margin-bottom: 15px;
-            }
-            
-            .location-card h3 {
-                font: 500 32px 'Playfair Display', serif;
-                margin: 0 0 12px;
-            }
-            
-            .location-card p {
-                font-size: 13px;
-                line-height: 1.8;
-                color: var(--muted);
-            }
-            
-            .map-link {
-                display: inline-block;
-                margin-top: 18px;
-                padding: 14px 22px;
-                background: var(--violet);
-                color: var(--snow);
-                font-size: 10px;
-                font-weight: 800;
-                letter-spacing: .13em;
-                text-transform: uppercase;
-                transition: .2s;
-            }
-            
-            .map-link:hover {
-                background: var(--ruby);
-                transform: translateY(-2px);
-            }
-            
-            .location-icon {
-                font: 38px 'Playfair Display';
-                color: var(--ruby);
-                margin-bottom: 15px;
-            }
-            
-            @media (max-width: 760px) {
-                .location-wrap {
-                    grid-template-columns: 1fr;
-                    gap: 25px;
-                }
-            
-                .location-card {
-                    padding: 25px;
-    }
-}
-
         }
     </style>
 </head>
@@ -864,6 +860,7 @@
         <nav>
             <a href="#story">Our story</a>
             <a href="#events">Celebrations</a>
+            <a href="#location">Location</a>
             <a href="#fun">Play</a>
             <a href="#gallery">Moments</a>
         </nav>
@@ -1105,42 +1102,41 @@
 
             </div>
         </section>
-        
+
         <!-- Wedding Location -->
         <section class="location" id="location">
-            <a href="#location">Location</a>
-        
+
             <div class="location-wrap">
-        
+
                 <div class="location-info">
                     <div class="eyebrow">COME CELEBRATE WITH US</div>
-        
+
                     <h2>
                         Find your way
                         <em>to forever.</em>
                     </h2>
-        
+
                     <p>
                         Every beautiful celebration deserves to be shared.
                         We look forward to welcoming you and celebrating
                         these special moments together.
                     </p>
                 </div>
-        
+
                 <div class="location-card">
-        
+
                     <div class="location-icon">♡</div>
-        
+
                     <div class="eyebrow">THE WEDDING VENUE</div>
-        
+
                     <h3>Vrindavan Vatika</h3>
-        
+
                     <p>
                         Gamda Brahmaniya
                         <br>
                         Gujarat, India
                     </p>
-        
+
                     <a
                         class="map-link"
                         href="https://maps.app.goo.gl/UNkew1V7RoQeeu4F8"
@@ -1149,11 +1145,11 @@
                     >
                         Get Directions ↗
                     </a>
-        
+
                 </div>
-        
+
             </div>
-        
+
         </section>
 
         <!-- Interactive Wedding Section -->
